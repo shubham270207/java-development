@@ -1,0 +1,4 @@
+com\techforge\studentdirectory\model\Student.class
+com\techforge\studentdirectory\util\DBConnection.class
+com\techforge\studentdirectory\dao\StudentDAO.class
+com\techforge\studentdirectory\servlet\StudentListServlet.class

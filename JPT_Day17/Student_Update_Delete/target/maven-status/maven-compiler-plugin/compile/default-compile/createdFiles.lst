@@ -1,0 +1,5 @@
+com\techforge\studentupdatedelete\dao\StudentDAO.class
+com\techforge\studentupdatedelete\servlet\StudentDeleteServlet.class
+com\techforge\studentupdatedelete\servlet\StudentListServlet.class
+com\techforge\studentupdatedelete\servlet\StudentEditServlet.class
+com\techforge\studentupdatedelete\model\Student.class
